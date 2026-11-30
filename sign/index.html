@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Sign Rental Agreement | Petals Paradise Events LLC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Lato:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f3ec;
+      --surface: #ffffff;
+      --ink: #241e19;
+      --muted: #6b5b4d;
+      --gold: #d4af37;
+      --gold-dark: #9c7918;
+      --gold-soft: #fdf8ec;
+      --border: #e6d7bd;
+      --dark: #1d1916;
+      --success: #2f855a;
+      --error: #c53030;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 14px 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 32px rgba(29, 25, 22, 0.08);
+    }
+    .header {
+      background: linear-gradient(135deg, #1d1916 0%, #2d241c 100%);
+      color: #f5df9d;
+      padding: 28px 24px 24px;
+      text-align: center;
+      border-bottom: 3px solid var(--gold);
+    }
+    .kicker {
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 26px;
+      margin: 0;
+      color: #f5df9d;
+      font-weight: 700;
+    }
+    .header-sub {
+      font-size: 13px;
+      color: #dfd3bf;
+      margin-top: 6px;
+    }
+    .body {
+      padding: 24px 24px 28px;
+    }
+    @media (max-width: 520px) {
+      .wrap { padding: 10px 8px 36px; }
+      .body { padding: 18px 15px 22px; }
+      .header { padding: 22px 16px 18px; }
+      .header h1 { font-size: 22px; }
+    }
+
+    .summary-box {
+      background: var(--gold-soft);
+      border: 1px solid #e4cfa0;
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+    .summary-box h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16px;
+      margin: 0 0 8px 0;
+      color: #6e5210;
+    }
+    .summary-box ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #3e342c;
+    }
+    .summary-box li { margin-bottom: 5px; }
+
+    details.full-terms {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fcfaf6;
+      margin-bottom: 22px;
+      overflow: hidden;
+    }
+    details.full-terms summary {
+      padding: 12px 16px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--gold-dark);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.full-terms summary::-webkit-details-marker { display: none; }
+    details.full-terms summary::after {
+      content: 'Read Full Agreement ▾';
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    details.full-terms[open] summary::after { content: 'Hide ▴'; }
+    .terms-body {
+      padding: 4px 16px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: #3e342c;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+    .terms-body h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 14px;
+      color: var(--gold-dark);
+      margin: 14px 0 4px;
+    }
+    .terms-body p, .terms-body li { margin: 0 0 6px; }
+    .terms-body ul { padding-left: 18px; margin: 4px 0 8px; }
+
+    .section-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      color: var(--dark);
+      margin: 0 0 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; gap: 12px; }
+    }
+    .field { margin-bottom: 14px; }
+    .grid .field { margin-bottom: 0; }
+    label.lbl {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+    input[type="text"], input[type="email"], input[type="tel"], input[type="date"] {
+      width: 100%;
+      padding: 12px 13px;
+      border: 1px solid #d9cbb3;
+      border-radius: 10px;
+      font-size: 15px;
+      font-family: inherit;
+      color: var(--ink);
+      background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    input:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+    }
+
+    .pill-row {
+      display: flex;
+      gap: 10px;
+    }
+    .pill-opt {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 12px;
+      border: 1.5px solid #d9cbb3;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      background: #fff;
+      transition: all 0.15s;
+    }
+    .pill-opt input { accent-color: var(--gold); width: 16px; height: 16px; }
+    .pill-opt.selected {
+      border-color: var(--gold);
+      background: var(--gold-soft);
+      color: #6e5210;
+    }
+
+    /* Signature Area */
+    .sig-section {
+      margin-top: 20px;
+      padding: 16px;
+      border: 1.5px solid var(--gold);
+      border-radius: 12px;
+      background: #fdfaf3;
+    }
+    .sig-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .sig-tab {
+      flex: 1;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid #d9cbb3;
+      background: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .sig-tab.active {
+      background: var(--dark);
+      color: #f5df9d;
+      border-color: var(--dark);
+    }
+    .canvas-wrap {
+      position: relative;
+      background: #ffffff;
+      border: 1.5px dashed #cbb894;
+      border-radius: 10px;
+      overflow: hidden;
+      touch-action: none;
+    }
+    canvas#sig-canvas {
+      display: block;
+      width: 100%;
+      height: 150px;
+      cursor: crosshair;
+      touch-action: none;
+    }
+    .canvas-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      color: #b8a894;
+      font-size: 14px;
+      font-style: italic;
+    }
+    .canvas-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .btn-clear {
+      background: none;
+      border: 1px solid #d9cbb3;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .btn-clear:hover { color: var(--error); border-color: var(--error); }
+
+    .typed-sig-input {
+      font-family: 'Brush Script MT', 'Segoe Script', 'Lucida Handwriting', cursive !important;
+      font-size: 26px !important;
+      padding: 12px 14px !important;
+    }
+
+    .agree-check {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-top: 16px;
+      cursor: pointer;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+    .agree-check input {
+      width: 20px;
+      height: 20px;
+      min-width: 20px;
+      margin-top: 2px;
+      accent-color: var(--gold);
+    }
+
+    .err-box {
+      display: none;
+      margin-top: 14px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: #fff5f5;
+      border: 1px solid #feb2b2;
+      color: var(--error);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .btn-submit {
+      width: 100%;
+      margin-top: 18px;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #d4af37 0%, #b88f1d 100%);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(212, 175, 55, 0.35);
+      transition: transform 0.12s, opacity 0.2s;
+    }
+    .btn-submit:active { transform: scale(0.99); }
+    .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    /* Confirmation View */
+    #confirmation-view { display: none; }
+    .success-banner {
+      background: #f0fff4;
+      border: 1.5px solid #68d391;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .success-banner h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: #22543d;
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+    .ref-id {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 14px;
+      border-radius: 20px;
+      background: #ffffff;
+      border: 1px solid #9ae6b4;
+      font-family: monospace;
+      font-size: 14px;
+      font-weight: 700;
+      color: #22543d;
+    }
+    .signed-summary {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      background: #fcfaf6;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+    .signed-summary div { margin-bottom: 6px; }
+    .signed-sig-preview {
+      margin-top: 12px;
+      padding: 12px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .signed-sig-preview img { max-height: 90px; max-width: 100%; }
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn-outline {
+      padding: 12px 22px;
+      border-radius: 30px;
+      border: 1.5px solid var(--gold);
+      background: #fff;
+      color: var(--gold-dark);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .footer {
+      text-align: center;
+      padding: 16px;
+      background: #faf6ee;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .footer a { color: var(--gold-dark); text-decoration: none; font-weight: 600; }
+    .hidden { display: none !important; }
+
+    @media print {
+      body { background: #fff; }
+      .wrap { max-width: 100%; padding: 0; }
+      .card { box-shadow: none; border: none; }
+      .no-print { display: none !important; }
+      details.full-terms { display: block !important; }
+      .terms-body { max-height: none !important; overflow: visible !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="header">
+        <div class="kicker">✦ Luxury Event Decor &amp; Party Rentals ✦</div>
+        <h1>🌸 Petals Paradise Events LLC</h1>
+        <div class="header-sub">Electronic Rental Agreement &middot; Ashburn, VA &middot; +1 848-448-6993</div>
+      </div>
+
+      <div class="body">
+        <!-- KEY TERMS -->
+        <div class="summary-box">
+          <h2>Key Rental Terms at a Glance</h2>
+          <ul>
+            <li><strong>Payment:</strong> Full payment is due at pickup (pickup orders) or at delivery before setup (delivery orders). No security deposit is collected.</li>
+            <li><strong>Cancellation:</strong> Free cancellation any time before pickup or delivery — please let us know as early as possible.</li>
+            <li><strong>Returns:</strong> Return items on the agreed date and time. No late fee applies; we will send a courtesy reminder (items unreturned after 7 days with no response are treated as lost).</li>
+            <li><strong>Cleaning:</strong> Return items clean (no food, drinks, wax, glitter, or tape residue). A cleaning fee applies if extra cleaning is needed.</li>
+            <li><strong>Damage &amp; Loss:</strong> You are responsible for items from pickup/delivery until return. Damaged, lost, or stolen items are billed at repair or replacement cost.</li>
+            <li><strong>Safe Use:</strong> Use items only for their intended purpose, protect them from weather, and ensure safe use during your event.</li>
+          </ul>
+        </div>
+
+        <!-- FULL AGREEMENT ACCORDION -->
+        <details class="full-terms" id="full-terms-details">
+          <summary>Petals Paradise Events LLC — Full Rental Agreement (v2026-11-30)</summary>
+          <div class="terms-body">
+            <h3>1. Parties &amp; Acceptance</h3>
+            <p>This Rental Agreement ("Agreement") is between <strong>Petals Paradise Events LLC</strong> ("Company", "we", "us"), represented by Mounika Biragoni, and the customer signing below ("Renter", "you"). Your electronic signature has the same legal effect as a handwritten signature.</p>
+            <h3>2. Rental Items &amp; Order Confirmation</h3>
+            <p>Submitting an inquiry does not guarantee availability. An order is confirmed only after we verify availability for your event date and confirm the items, quantities, final price quote, and pickup/delivery schedule.</p>
+            <h3>3. Payment</h3>
+            <ul>
+              <li><strong>Pickup Orders:</strong> Full payment is due at pickup before items are released.</li>
+              <li><strong>Delivery Orders:</strong> Full payment is due at delivery before setup begins.</li>
+              <li>Accepted methods include Zelle, Venmo, Cash App, and card payments via Square. No security deposit is collected upfront; any cleaning, repair, or replacement charges are billed after return.</li>
+            </ul>
+            <h3>4. Cancellations &amp; Changes</h3>
+            <p>You may cancel free of charge any time before pickup or delivery. Please notify us as early as possible by phone, text, or email. Changes are subject to availability.</p>
+            <h3>5. Rental Period &amp; Returns</h3>
+            <p>The rental period begins at pickup or delivery and ends when all items are returned or collected at the agreed date and time. There is no late fee; we will send a courtesy reminder. Items unreturned with no response within <strong>7 days</strong> after the agreed return date are treated as lost and billed under Section 8.</p>
+            <h3>6. Condition at Pickup / Delivery</h3>
+            <p>Please check and count all items when you receive them and notify us right away of any missing or damaged piece. Items not reported at pickup or delivery are considered received complete and in good condition.</p>
+            <h3>7. Care, Use &amp; Cleaning</h3>
+            <ul>
+              <li>Use items only for their intended purpose. Do not modify, repaint, cut, nail, staple, or permanently attach anything to them.</li>
+              <li>Protect items from rain, wind, extreme heat, and weather. Outdoor tents and backdrops must be properly secured.</li>
+              <li>Do not sub-rent, lend, or move items to another location without our approval.</li>
+              <li><strong>Return items clean:</strong> remove food, drinks, candle wax, glitter, confetti, tape, and adhesive residue. If extra cleaning is required beyond normal wiping, a reasonable cleaning fee will be charged.</li>
+            </ul>
+            <h3>8. Damage, Loss &amp; Theft</h3>
+            <p>Renter assumes full custody and responsibility from receipt until return. Normal wear and tear is not charged. Damaged or stained items are billed at reasonable repair or professional cleaning cost; lost, stolen, or irreparable items are billed at full replacement cost. Itemized invoices are due within 7 days.</p>
+            <h3>9. Delivery, Setup &amp; Collection</h3>
+            <p>For delivery orders, Renter agrees to provide safe, clear, level access at the scheduled time, confirm venue approval for outside vendors, and have an adult (18+) present to receive the items.</p>
+            <h3>10. Safety, Liability &amp; Indemnification</h3>
+            <p>Renter is responsible for the safe use of all items by Renter and guests. To the fullest extent permitted by law, Petals Paradise Events LLC is not liable for injury, property damage, or loss arising from rental use, weather, or venue conditions, except for gross negligence or willful misconduct. Renter agrees to indemnify and hold harmless Petals Paradise Events LLC from claims arising from rental usage. Total liability shall not exceed the rental amount paid.</p>
+            <h3>11. General &amp; Governing Law</h3>
+            <p>Governed by the laws of the <strong>Commonwealth of Virginia</strong>, with venue in <strong>Loudoun County, Virginia</strong>.</p>
+          </div>
+        </details>
+
+        <!-- SIGNING FORM -->
+        <form id="sign-form" novalidate>
+          <h2 class="section-heading">Your Details</h2>
+          <div class="grid">
+            <div class="field">
+              <label class="lbl" for="f-name">Full Name *</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="e.g. Priya Sharma" required />
+            </div>
+            <div class="field">
+              <label class="lbl" for="f-phone">Phone Number *</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 703-555-0199" required />
+            </div>
+            <div class="field">
+              <label class="lbl" for="f-email">Email Address *</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder="Signed copy sent here" required />
+            </div>
+            <div class="field">
+              <label class="lbl" for="f-date">Event Date *</label>
+              <input id="f-date" name="event_date" type="date" required />
+            </div>
+            <div class="field">
+              <label class="lbl" for="f-order">Order ID (optional)</label>
+              <input id="f-order" name="order_id" type="text" placeholder="e.g. PPE-20261201-123" />
+            </div>
+            <div class="field">
+              <label class="lbl">Fulfillment Method</label>
+              <div class="pill-row">
+                <label class="pill-opt selected" id="pill-pickup">
+                  <input type="radio" name="fulfillment" value="Pickup" checked /> Pickup
+                </label>
+                <label class="pill-opt" id="pill-delivery">
+                  <input type="radio" name="fulfillment" value="Delivery" /> Delivery
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top: 14px;">
+            <label class="lbl" for="f-address">Event / Delivery Address (optional)</label>
+            <input id="f-address" name="address" type="text" autocomplete="street-address" placeholder="Street address, City, VA" />
+          </div>
+
+          <!-- SIGNATURE PAD -->
+          <div class="sig-section">
+            <label class="lbl" style="color: #6e5210; margin-bottom: 8px;">Your Signature *</label>
+            <div class="sig-tabs">
+              <button type="button" class="sig-tab active" id="tab-draw">✍️ Draw Signature</button>
+              <button type="button" class="sig-tab" id="tab-type">⌨️ Type Name</button>
+            </div>
+
+            <div id="draw-pane">
+              <div class="canvas-wrap">
+                <canvas id="sig-canvas"></canvas>
+                <div class="canvas-placeholder" id="canvas-ph">Sign here with your finger or mouse</div>
+              </div>
+              <div class="canvas-actions">
+                <span>Use your finger or mouse to sign above</span>
+                <button type="button" class="btn-clear" id="btn-clear-sig">Clear</button>
+              </div>
+            </div>
+
+            <div id="type-pane" class="hidden">
+              <input id="f-typed-sig" type="text" class="typed-sig-input" placeholder="Type your full name" maxlength="120" />
+              <div class="canvas-actions"><span>Typing your full name serves as your electronic signature</span></div>
+            </div>
+
+            <label class="agree-check">
+              <input id="f-agree" type="checkbox" required />
+              <span>I have read and agree to the <strong>Petals Paradise Events LLC Rental Agreement</strong>, including my responsibility for returning items clean and for any damage, loss, or theft during the rental period.</span>
+            </label>
+          </div>
+
+          <div class="err-box" id="err-box" role="alert"></div>
+
+          <button type="submit" class="btn-submit" id="btn-submit">✍️ Sign &amp; Submit Rental Agreement</button>
+        </form>
+
+        <!-- CONFIRMATION VIEW -->
+        <div id="confirmation-view">
+          <div class="success-banner">
+            <h2>✅ Rental Agreement Signed!</h2>
+            <div style="font-size: 14px; color: #276749;">Thank you! A signed copy has been emailed to <strong id="c-email"></strong>.</div>
+            <div class="ref-id" id="c-ref"></div>
+          </div>
+
+          <div class="signed-summary">
+            <div><strong>Renter:</strong> <span id="c-name"></span> (<span id="c-phone"></span>)</div>
+            <div><strong>Event Date:</strong> <span id="c-date"></span> &middot; <strong>Fulfillment:</strong> <span id="c-fulfill"></span></div>
+            <div id="c-order-row" class="hidden"><strong>Order ID:</strong> <span id="c-order"></span></div>
+            <div id="c-addr-row" class="hidden"><strong>Address:</strong> <span id="c-addr"></span></div>
+            <div><strong>Signed On:</strong> <span id="c-time"></span></div>
+            <div class="signed-sig-preview">
+              <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #8a6d1c; margin-bottom: 6px; font-weight: 700;">Electronic Signature</div>
+              <div id="c-sig-render"></div>
+            </div>
+          </div>
+
+          <div class="btn-row no-print">
+            <button type="button" class="btn-outline" id="btn-print-copy">🖨️ Print / Save Signed PDF</button>
+            <a href="/" class="btn-outline">Visit Petals Paradise Events</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <strong>Petals Paradise Events LLC</strong> &middot; Ashburn, VA &middot;
+        <a href="tel:+18484486993">+1 848-448-6993</a> &middot;
+        <a href="mailto:contact@petalsparadiseevents.com">contact@petalsparadiseevents.com</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const AGREEMENT_VERSION = '2026-11-30';
+      let sigMode = 'draw';
+      let hasDrawn = false;
+
+      // Pre-fill from URL params if provided (?name=...&email=...&phone=...&order=...&date=...&method=...&address=...)
+      const params = new URLSearchParams(window.location.search);
+      const setVal = (id, key) => { const v = params.get(key); if (v) document.getElementById(id).value = v; };
+      setVal('f-name', 'name');
+      setVal('f-email', 'email');
+      setVal('f-phone', 'phone');
+      setVal('f-order', 'order');
+      setVal('f-date', 'date');
+      setVal('f-address', 'address');
+      const m = (params.get('method') || '').toLowerCase();
+      if (m === 'delivery') {
+        document.querySelector('input[name="fulfillment"][value="Delivery"]').checked = true;
+      }
+
+      // Fulfillment radio pill styling
+      const updatePills = () => {
+        const val = document.querySelector('input[name="fulfillment"]:checked')?.value || 'Pickup';
+        document.getElementById('pill-pickup').classList.toggle('selected', val === 'Pickup');
+        document.getElementById('pill-delivery').classList.toggle('selected', val === 'Delivery');
+      };
+      document.querySelectorAll('input[name="fulfillment"]').forEach(r => r.addEventListener('change', updatePills));
+      updatePills();
+
+      // Canvas Signature Pad (high-DPI + mouse & touch via Pointer Events)
+      const canvas = document.getElementById('sig-canvas');
+      const ctx = canvas.getContext('2d');
+      const ph = document.getElementById('canvas-ph');
+
+      function resizeCanvas() {
+        const ratio = Math.max(window.devicePixelRatio || 1, 1);
+        const rect = canvas.getBoundingClientRect();
+        if (!rect.width) return;
+        const prev = hasDrawn ? canvas.toDataURL('image/png') : null;
+        canvas.width = rect.width * ratio;
+        canvas.height = rect.height * ratio;
+        ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+        ctx.lineWidth = 2.4;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.strokeStyle = '#1d1916';
+        if (prev) {
+          const img = new Image();
+          img.onload = () => ctx.drawImage(img, 0, 0, rect.width, rect.height);
+          img.src = prev;
+        }
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      let drawing = false;
+      function getPos(e) {
+        const rect = canvas.getBoundingClientRect();
+        return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+      }
+      canvas.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        canvas.setPointerCapture(e.pointerId);
+        drawing = true;
+        const p = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        hasDrawn = true;
+        ph.style.display = 'none';
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!drawing) return;
+        e.preventDefault();
+        const p = getPos(e);
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      });
+      const stopDraw = () => { drawing = false; };
+      canvas.addEventListener('pointerup', stopDraw);
+      canvas.addEventListener('pointercancel', stopDraw);
+
+      document.getElementById('btn-clear-sig').addEventListener('click', () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        hasDrawn = false;
+        ph.style.display = 'flex';
+      });
+
+      // Switch Draw / Type mode
+      const tabDraw = document.getElementById('tab-draw');
+      const tabType = document.getElementById('tab-type');
+      const drawPane = document.getElementById('draw-pane');
+      const typePane = document.getElementById('type-pane');
+
+      tabDraw.addEventListener('click', () => {
+        sigMode = 'draw';
+        tabDraw.classList.add('active'); tabType.classList.remove('active');
+        drawPane.classList.remove('hidden'); typePane.classList.add('hidden');
+        resizeCanvas();
+      });
+      tabType.addEventListener('click', () => {
+        sigMode = 'type';
+        tabType.classList.add('active'); tabDraw.classList.remove('active');
+        typePane.classList.remove('hidden'); drawPane.classList.add('hidden');
+        const typedInput = document.getElementById('f-typed-sig');
+        if (!typedInput.value.trim()) typedInput.value = document.getElementById('f-name').value.trim();
+        typedInput.focus();
+      });
+
+      // Submit handler
+      const form = document.getElementById('sign-form');
+      const errBox = document.getElementById('err-box');
+      const btnSubmit = document.getElementById('btn-submit');
+
+      function showErr(msg) {
+        errBox.textContent = msg;
+        errBox.style.display = 'block';
+        errBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        errBox.style.display = 'none';
+
+        const name = document.getElementById('f-name').value.trim();
+        const phone = document.getElementById('f-phone').value.trim();
+        const email = document.getElementById('f-email').value.trim();
+        const eventDate = document.getElementById('f-date').value.trim();
+        const orderId = document.getElementById('f-order').value.trim();
+        const address = document.getElementById('f-address').value.trim();
+        const fulfillment = document.querySelector('input[name="fulfillment"]:checked')?.value || 'Pickup';
+        const agreed = document.getElementById('f-agree').checked;
+
+        if (!name || !phone || !email || !eventDate) {
+          return showErr('Please fill in your Full Name, Phone Number, Email Address, and Event Date.');
+        }
+        if (!/^\S+@\S+\.\S+$/.test(email)) {
+          return showErr('Please enter a valid email address so we can send your signed copy.');
+        }
+
+        let signatureImage = '';
+        let signatureText = '';
+        if (sigMode === 'draw') {
+          if (!hasDrawn) return showErr('Please draw your signature in the box above (or switch to "Type Name").');
+          signatureImage = canvas.toDataURL('image/png');
+          signatureText = name;
+        } else {
+          signatureText = document.getElementById('f-typed-sig').value.trim();
+          if (signatureText.length < 2) return showErr('Please type your full name to sign.');
+        }
+
+        if (!agreed) {
+          return showErr('Please check the box confirming that you agree to the Rental Agreement.');
+        }
+
+        btnSubmit.disabled = true;
+        btnSubmit.textContent = 'Submitting Signature...';
+
+        try {
+          const res = await fetch('/api/sign_agreement.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              name,
+              phone,
+              email,
+              event_date: eventDate,
+              order_id: orderId,
+              fulfillment,
+              address,
+              signature_mode: sigMode,
+              signature_text: signatureText,
+              signature_image: signatureImage,
+              agreed: true,
+              agreement_version: AGREEMENT_VERSION
+            })
+          });
+          const data = await res.json();
+          if (!res.ok || !data.success) {
+            throw new Error(data.error || 'Could not submit your signed agreement. Please try again.');
+          }
+
+          // Populate confirmation view
+          document.getElementById('c-email').textContent = email;
+          document.getElementById('c-ref').textContent = data.agreement_id;
+          document.getElementById('c-name').textContent = name;
+          document.getElementById('c-phone').textContent = phone;
+          document.getElementById('c-date').textContent = eventDate;
+          document.getElementById('c-fulfill').textContent = fulfillment;
+          document.getElementById('c-time').textContent = data.signed_at_display;
+
+          if (orderId) {
+            document.getElementById('c-order').textContent = orderId;
+            document.getElementById('c-order-row').classList.remove('hidden');
+          }
+          if (address) {
+            document.getElementById('c-addr').textContent = address;
+            document.getElementById('c-addr-row').classList.remove('hidden');
+          }
+
+          const sigRender = document.getElementById('c-sig-render');
+          if (sigMode === 'draw' && signatureImage) {
+            const img = document.createElement('img');
+            img.src = signatureImage;
+            img.alt = 'Customer signature';
+            sigRender.innerHTML = '';
+            sigRender.appendChild(img);
+          } else {
+            sigRender.innerHTML = `<div style="font-family: 'Brush Script MT', 'Segoe Script', cursive; font-size: 30px; color: #1d1916;"></div>`;
+            sigRender.firstChild.textContent = signatureText;
+          }
+
+          form.classList.add('hidden');
+          document.getElementById('confirmation-view').style.display = 'block';
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } catch (err) {
+          showErr(err.message || 'Network error. Please check your connection and try again.');
+          btnSubmit.disabled = false;
+          btnSubmit.textContent = '✍️ Sign & Submit Rental Agreement';
+        }
+      });
+
+      document.getElementById('btn-print-copy').addEventListener('click', () => {
+        document.getElementById('full-terms-details').open = true;
+        setTimeout(() => window.print(), 100);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -87,7 +87,7 @@
 Options -Indexes
 
 # Protect System, Secret, PII Data & Internal Files
-<FilesMatch "^(\.htaccess|\.htpasswd|\.env.*|config\.php|secrets\.php|secrets\.example\.php|leads\.json|orders\.json|scrape\.py|ARCHITECTURE_AND_CODE_FLOW\.md|SECURITY_REMEDIATION\.md|git-lfs\.tar\.gz)$">
+<FilesMatch "^(\.htaccess|\.htpasswd|\.env.*|config\.php|secrets\.php|secrets\.example\.php|leads\.json|orders\.json|signed_agreements\.json|scrape\.py|ARCHITECTURE_AND_CODE_FLOW\.md|SECURITY_REMEDIATION\.md|git-lfs\.tar\.gz)$">
     <IfModule mod_authz_core.c>
         Require all denied
     </IfModule>
