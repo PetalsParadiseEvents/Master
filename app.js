@@ -1429,6 +1429,7 @@ function renderGallery() {
 
 function renderVideos() {
     const videos = [
+        { url: "./wp-content/uploads/2026/12/Decor Video.mp4", title: "Signature Event Decor ✨" },
         { url: "./wp-content/uploads/2026/08/Summer Vibes.mp4", title: "Summer Vibes 🌞" },
         { url: "./wp-content/uploads/2026/07/Washington DC Fireworks.mov", title: "Washington DC Fireworks 🎆" },
         { url: "./wp-content/uploads/2025/09/Wedding-Set-up-@dcwarmemorial-petalsparadiseevents-eventrentals-eventdecor-weddingsetup-dcw.mp4", title: "Wedding Set-up @ DC War Memorial" },
@@ -1455,7 +1456,24 @@ function renderVideos() {
                 <p class="section-subtitle">Experience the magic of our event transformations through these highlights.</p>
             </div>
 
-            <div style="margin-bottom: 3rem;">
+            <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem;">
+                ${videos.map(v => `
+                    <div class="card" style="padding: 0.5rem; background: var(--surface-color); overflow: hidden; border-radius: 16px;">
+                        <div style="aspect-ratio: 9/16; width: 100%; border-radius: 12px; overflow: hidden; background: #000; display: flex; align-items: center;">
+                            <video controls playsinline preload="metadata" style="width: 100%; height: auto; display: block;">
+                                <source src="${v.url}">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div style="padding: 1rem 0.5rem;">
+                            <h4 style="color: var(--primary-color); font-size: 0.95rem; margin-bottom: 0.2rem;">${v.title}</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.8rem; font-style: italic;">#petalsparadiseevents</p>
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
+
+            <div style="margin-top: 3rem; margin-bottom: 2rem;">
                 <h3 style="color: var(--primary-color); border-left: 4px solid var(--primary-color); padding-left: 1rem; margin-bottom: 1.5rem;">&#10024; Featured &#8212; Haldi / Maiyan Decor</h3>
                 <div style="display: flex; justify-content: center; align-items: flex-start; gap: 2rem; flex-wrap: wrap;">
                     <div style="background: linear-gradient(135deg, rgba(212,175,55,0.12), rgba(245,200,66,0.06)); border: 1px solid rgba(212,175,55,0.3); border-radius: 20px; padding: 1.5rem; max-width: 420px; width: 100%; box-shadow: 0 8px 32px rgba(212,175,55,0.15);">
@@ -1490,23 +1508,6 @@ function renderVideos() {
                         </a>
                     </div>
                 </div>
-            </div>
-
-            <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem;">
-                ${videos.map(v => `
-                    <div class="card" style="padding: 0.5rem; background: var(--surface-color); overflow: hidden; border-radius: 16px;">
-                        <div style="aspect-ratio: 9/16; width: 100%; border-radius: 12px; overflow: hidden; background: #000; display: flex; align-items: center;">
-                            <video controls preload="metadata" style="width: 100%; height: auto; display: block;">
-                                <source src="${v.url}">
-                                Your browser does not support the video tag.
-                            </video>
-                        </div>
-                        <div style="padding: 1rem 0.5rem;">
-                            <h4 style="color: var(--primary-color); font-size: 0.95rem; margin-bottom: 0.2rem;">${v.title}</h4>
-                            <p style="color: var(--text-secondary); font-size: 0.8rem; font-style: italic;">#petalsparadiseevents</p>
-                        </div>
-                    </div>
-                `).join('')}
             </div>
 
             <div class="text-center mt-2">
